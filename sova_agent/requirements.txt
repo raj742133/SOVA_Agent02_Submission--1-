@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+pandas
+openpyxl
+sqlalchemy
+psycopg2-binary
+python-multipart
+requests
+python-dotenv
+xlsxwriter
